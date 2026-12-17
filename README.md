@@ -4,3 +4,4 @@
 
 [![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/aade4182-5565-4ed6-82d8-a4eee4457a84)](https://www.boot.dev/certificates/aade4182-5565-4ed6-82d8-a4eee4457a84)
 
+[![Boot.dev Build a BookBot in Python certificate](https://api.boot.dev/v1/static/certificate/75aa8c6a-a4d2-4bab-bb69-6a5534c1eb46)](https://www.boot.dev/certificates/75aa8c6a-a4d2-4bab-bb69-6a5534c1eb46)
